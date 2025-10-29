@@ -235,7 +235,6 @@ export default function Footer() {
                 <textarea
                   id="message"
                   name="message"
-                  name="message"
                   value={formData.message}
                   onChange={handleInputChange}
                   rows={5}

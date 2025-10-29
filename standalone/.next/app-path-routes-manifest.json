@@ -1,0 +1,13 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/contact/route": "/api/contact",
+  "/contact/page": "/contact",
+  "/demo/page": "/demo",
+  "/favicon.ico/route": "/favicon.ico",
+  "/mentions-legales/page": "/mentions-legales",
+  "/offre/page": "/offre",
+  "/page": "/",
+  "/politique-confidentialite/page": "/politique-confidentialite",
+  "/qui-sommes-nous/page": "/qui-sommes-nous"
+}

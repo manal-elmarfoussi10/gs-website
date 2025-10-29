@@ -36,6 +36,18 @@ yarn-error.log*
 # vercel
 .vercel
 
+# vscode
+.vscode/
+
+# deployment
+deployment/
+
+# standalone
+standalone/
+
+# static
+static/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
